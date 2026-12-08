@@ -25,9 +25,9 @@
     "E10b_poisoning_summary_EXPLORATORY.csv": "5a3f69ba452076c058a96ae2ba3092181a569a7153638e2318534f488ebac313"
   },
   "scope": {
-    "E10a": "Frozen A0 classifier white-box assessment, fixed original C thresholds, one control and eight transformed conditions; no transfer to other classifiers.",
-    "E10b": "Uniform random label errors and error-hiding scenarios aggregated separately, four levels and fifty repeats per level, evaluated on original T."
+    "E10a": "White-box L-infinity PGD on the frozen A0 ensemble (attacker knows the 5 classifier models and temperatures, not the risk score g or thresholds). Two attacks x four strengths: pgd_untargeted and pgd_confident_v2, eps 0.01/0.02/0.05/0.10 in A0 normalised input units; 10 steps, step 2.5*eps/10, random start, seed 2027. Perturbation converted to mV and added to raw and filtered signals; Raw-Q and Filtered-Q recomputed. Original C thresholds, T 2,882 records. One zero-perturbation control. No transfer to other classifiers.",
+    "E10b": "Calibration label contamination of the original C (1,646 records): error_hiding and random_flip, fractions 0.01/0.02/0.05/0.10, 50 repeats each, seed 2028. Recertification with the frozen candidate grid and fixed-sequence start; evaluation on the uncontaminated original T."
   },
-  "version_note": "Corrected v8.1.1 confident-condition assessment distinguishes its evaluation objective from the v1 untargeted-equivalent behavior.",
-  "aggregation_note": "Published E10a ranges pool transformation conditions by policy. Published E10b counts sum the four levels by policy and label condition. Raw attack parameters and executable generation routines are outside the evidence snapshot."
+  "version_note": "The frozen v1 pgd_confident objective (BCE of the ensemble mean probability toward the wrong label) is a monotone function of the mean probability, so under sign-PGD its update equals pgd_untargeted; this was re-confirmed bit-for-bit before the run. The v8.1.1 corrected objective pgd_confident_v2 maximises mean_m log p_m(wrong) - 1.0 x SD_m(p_m(wrong)) over the five temperature-scaled models (lambda fixed before results).",
+  "aggregation_note": "Condition IDs: U01-U10 = pgd_untargeted eps 0.01-0.10, C01-C10 = pgd_confident_v2 eps 0.01-0.10, EH01-EH10 and RF01-RF10 = error_hiding and random_flip fractions 0.01-0.10 (see E10_condition_definitions.csv). Condition tables are re-derived from the original run outputs in run_outputs/, whose SHA-256 values match the run COMPLETE.json files. The executed code is notebook/ECG_AF_Colab_T2882_E10a_E10b.ipynb (embedded bundle SHA-256 equals execution_bundle_sha256)."
 }

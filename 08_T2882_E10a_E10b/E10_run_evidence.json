@@ -9,7 +9,9 @@
       "thesis_v8_1_cinc_t2882_r1_E10a_E10b_v1"
     ],
     "code_cells": 5,
-    "saved_cell_outputs": 0
+    "saved_cell_outputs": 0,
+    "path": "notebook/ECG_AF_Colab_T2882_E10a_E10b.ipynb",
+    "embedded_bundle_sha256": "a4a034437f8325ce0ea968e5a2420df2c2b71ed2ecdeae14aaf9ef143409fe44"
   },
   "run": {
     "source_run": "thesis_v8_1_cinc_t2882_r1",
@@ -30,15 +32,32 @@
     },
     "shared_evidence_sha256": {
       "E10a_aggregate.csv": "10cb44b18c390eb2a55850b036b29f4b05aba2ca58a56828e0a022c8e6e41899",
-      "E10a_condition_results.csv": "7f16a6414e24a428f12b63b94a94be615492237a36fbe57955d878006464ca8d",
+      "E10a_condition_results.csv": "b31cb75955fc7ac2456b930a483967a60079806092e5df5ff9560c62493c1d06",
       "E10b_aggregate.csv": "34e0b13b72ee6ebd60fdc6bb5d77a315218a672d0c821f2f1a9a5f79eea74a3c",
-      "E10b_random_condition_results.csv": "fb9acfabe6d5c8231b07afbed284c05ac55933bebc3ec2af32a06c2196d0a6b3",
-      "E10b_error_hiding_condition_results.csv": "80b0bfbc98ce9cc419e4fe51b657babce8b5d01548fcce117486d37332431f54",
-      "INPUTS_summary.json": "d21bf47009fcc38a6583fb4ba6ca96a02ea99f22a0815dc3b30d61e37544922b"
+      "E10b_random_condition_results.csv": "bf385148564f996ac83c1d8463c9a31fa506c65d9480345343431d547667d56c",
+      "E10b_error_hiding_condition_results.csv": "5220b1d9c576ffd140814a90054243e46b9c6edfad9eda1d9b2ec2524c347c82",
+      "INPUTS_summary.json": "c0a20b7b5724a288969689045a2c7f9a47abd3ae8729727bfca40330d9f2c47c",
+      "E10_condition_definitions.csv": "a6216225358db7cc3acbd12439ab2074f87c5f54dbee3c7a9d6cc268f659f4b4"
     }
   },
   "report": "E10a_results.md",
   "input_summary": "INPUTS_summary.json",
   "evidence_verification": "E10_reviewer_verification.json",
-  "verification_scope": "The notebook digest identifies the copy supplied for review. Its declared run IDs agree with the completion provenance. Completed-run observations are supported by the separately archived aggregate files."
+  "verification_scope": "The notebook is the executed copy; its embedded bundle SHA-256 equals bundle_sha256 in run_outputs/E10a/INPUTS.json. run_outputs/ files match the run COMPLETE.json hashes. Condition tables are re-derived from run_outputs/.",
+  "run_outputs": {
+    "run_outputs/E10a/COMPLETE.json": "a70cc7970a65e5de46a9eabc417d41e69748dd093eb0581b79b8787d6dc1e678",
+    "run_outputs/E10a/E10a_evasion_EXPLORATORY.csv": "4e458a81a0f26e6917f5c2e48e66bbbf7e540d9f2e60cc5c9f3a68b069948ff0",
+    "run_outputs/E10a/E10a_paired_vs_control_EXPLORATORY.csv": "ddc8f0190fc995a455e2de001e33ace5acf58909a47faa59af3731a07ce055e9",
+    "run_outputs/E10a/E10a_report.md": "b2a4e72928d104912a17fbbf37bd01b701d2f9525e8088b811f909b21c544279",
+    "run_outputs/E10a/E10a_reproduction_check.json": "2dd6c205bce31564532e2c620a1f2132ef8cf255576ef919ac5c91099d7a8901",
+    "run_outputs/E10a/E10a_silent_error_by_eps.png": "90233edc6ee0eeb1f2a36da66b6f03ef4bb43182c1dbca63c7f28dc796c69a97",
+    "run_outputs/E10a/INPUTS.json": "a33a6c18e7a1db5224abf406211d29cbe59528845b840c5cff7acddc98e9e064",
+    "run_outputs/E10b/COMPLETE.json": "1774f08fa3ecd9fecde6d8ad8555567db5c84c9a1db2b5a8c2adefd310bbd6e9",
+    "run_outputs/E10b/E10b_clean_reference.csv": "ca69074d21c0336460ea830b60eda715c90fa21dccb953dda7282c2faf716b54",
+    "run_outputs/E10b/E10b_poisoning_repeats_EXPLORATORY.csv": "e8a1d962bd755d51b1a9e4cfa775e21438ec0c04de92faced28fcf951d9b64e2",
+    "run_outputs/E10b/E10b_poisoning_summary_EXPLORATORY.csv": "5a3f69ba452076c058a96ae2ba3092181a569a7153638e2318534f488ebac313",
+    "run_outputs/E10b/E10b_report.md": "19ae4470b62e806cdac238fee6458acfcd1fbef11388394f13abfd3565e825ec",
+    "run_outputs/E10b/INPUTS.json": "c3748ff7774c656fbbf5b80c4aa1d965077727138000aeaedcc478174b9b5b7d",
+    "run_outputs/SUMMARY.json": "5be55cb0a0e57a762acd190600012c9d57c8f57129ddd9711c8604ccd210d611"
+  }
 }
