@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "source_run": "thesis_v8_1_cinc_t2882_r1",
+  "completed_at_utc": "2026-12-07T17:42:31.484303+00:00",
+  "result_folders": [
+    "E10a",
+    "E10b"
+  ],
+  "deviation": "E10a pgd_confident: the frozen v1 objective is a monotone function of the ensemble mean probability, so its sign gradient equals pgd_untargeted. The v8.1.1 corrected attack pgd_confident_v2 (mean per-model log wrong-class probability minus 1.0 x between-model SD) is used, as already recorded for v8.1.1 and preregistered in v9. Other systems' transfer attacks are not run; A0 only."
+}

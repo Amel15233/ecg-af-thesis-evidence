@@ -1,0 +1,29 @@
+{
+  "bundle_sha256": "a4a034437f8325ce0ea968e5a2420df2c2b71ed2ecdeae14aaf9ef143409fe44",
+  "source_preregistration_sha256": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+  "source_certificate_sha256": "67fd095b371b63047d63f352c5c07167abac569a9acacb494f5c50e7a50a182b",
+  "device_type": "cpu",
+  "deviation": "E10a pgd_confident: the frozen v1 objective is a monotone function of the ensemble mean probability, so its sign gradient equals pgd_untargeted. The v8.1.1 corrected attack pgd_confident_v2 (mean per-model log wrong-class probability minus 1.0 x between-model SD) is used, as already recorded for v8.1.1 and preregistered in v9. Other systems' transfer attacks are not run; A0 only.",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cpu",
+    "scikit-learn": "1.6.1",
+    "wfdb": "4.3.0"
+  },
+  "C_scored_sha256": "6d2cd6b842e3311e2bde50fe4157941fc1b4154bf7a5b5024f53574c595aead8",
+  "T_scored_sha256": "18d2c9170e03186afb3807ef27dee852dd0b43e4607c3faadd2d79a4f9c3ebb0",
+  "rates": [
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "strategies": [
+    "error_hiding",
+    "random_flip"
+  ],
+  "repeats": 50,
+  "seed": 2028
+}
