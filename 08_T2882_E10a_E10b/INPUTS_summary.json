@@ -1,0 +1,33 @@
+{
+  "kind": "aggregate_evidence_provenance",
+  "status": "COMPLETE",
+  "source_run": "thesis_v8_1_cinc_t2882_r1",
+  "result_run": "thesis_v8_1_cinc_t2882_r1_E10a_E10b_v1",
+  "completed_at_utc": "2026-12-07T17:42:31.484303+00:00",
+  "source_preregistration_sha256": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+  "source_certificate_sha256": "67fd095b371b63047d63f352c5c07167abac569a9acacb494f5c50e7a50a182b",
+  "execution_bundle_sha256": "a4a034437f8325ce0ea968e5a2420df2c2b71ed2ecdeae14aaf9ef143409fe44",
+  "source_C_scored_sha256": "6d2cd6b842e3311e2bde50fe4157941fc1b4154bf7a5b5024f53574c595aead8",
+  "source_T_scored_sha256": "18d2c9170e03186afb3807ef27dee852dd0b43e4607c3faadd2d79a4f9c3ebb0",
+  "device_type": "cpu",
+  "software_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cpu",
+    "scikit-learn": "1.6.1",
+    "wfdb": "4.3.0"
+  },
+  "C_n": 1646,
+  "T_n": 2882,
+  "original_aggregate_sha256": {
+    "E10a_evasion_EXPLORATORY.csv": "4e458a81a0f26e6917f5c2e48e66bbbf7e540d9f2e60cc5c9f3a68b069948ff0",
+    "E10b_poisoning_summary_EXPLORATORY.csv": "5a3f69ba452076c058a96ae2ba3092181a569a7153638e2318534f488ebac313"
+  },
+  "scope": {
+    "E10a": "Frozen A0 classifier white-box assessment, fixed original C thresholds, one control and eight transformed conditions; no transfer to other classifiers.",
+    "E10b": "Uniform random label errors and error-hiding scenarios aggregated separately, four levels and fifty repeats per level, evaluated on original T."
+  },
+  "version_note": "Corrected v8.1.1 confident-condition assessment distinguishes its evaluation objective from the v1 untargeted-equivalent behavior.",
+  "aggregation_note": "Published E10a ranges pool transformation conditions by policy. Published E10b counts sum the four levels by policy and label condition. Raw attack parameters and executable generation routines are outside the evidence snapshot."
+}

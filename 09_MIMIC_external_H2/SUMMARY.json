@@ -1,0 +1,147 @@
+{
+  "registration": {
+    "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+    "registry_reference": "https://osf.io/b9xqn/overview",
+    "reported_registered_at_utc": "2026-12-07T05:49:00+00:00",
+    "registration_match_attested_by_user": true,
+    "reference": "MACHINE"
+  },
+  "status": "H2_COVERAGE_SUPERIORITY_NOT_SHOWN",
+  "C": {
+    "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+    "C_flow": {
+      "selected": 40000,
+      "with_reference": 37892,
+      "without_reference": 2108,
+      "AF": 2317,
+      "reference_sha256": "66ec1f7ccebbb73d4e5645f45e811e7460cc1319c2bd988cf40955f776bbdc3d"
+    },
+    "policies": {
+      "M2": {
+        "tau": 0.7252895616206484,
+        "certified": true,
+        "start_index": 13,
+        "n_tested": 17,
+        "failure_reason": null
+      },
+      "M3": {
+        "tau": 0.8553435886878157,
+        "certified": true,
+        "start_index": 22,
+        "n_tested": 10,
+        "failure_reason": null
+      },
+      "M4": {
+        "tau": 0.3198927883893118,
+        "certified": true,
+        "start_index": 13,
+        "n_tested": 16,
+        "failure_reason": null
+      }
+    },
+    "C_delta": {
+      "M2": 0.05,
+      "M3": 0.05,
+      "M4": 0.1
+    },
+    "fixed_sequence_sha256": {
+      "M2": "33b25b5261766e88409fbfea8fa0ac1f9a5ffa3ff97c35291230afd0ebcf3808",
+      "M3": "7cc9c6fe4d90e7a543fd4a633d169e6fa0df180c33ad260120aff83a7aefe6ab",
+      "M4": "a0ab8c0ab6356725aa9f729d876b9ea6ebad3079f9930f704310e745781d621b"
+    }
+  },
+  "T_flow": {
+    "selected": 30000,
+    "with_reference": 28391,
+    "without_reference": 1609,
+    "AF": 1781,
+    "reference_sha256": "8ac9f44cc0fd039b7f87bf28997e0592c8c74788dbd2f3788298e6a215c230d4"
+  },
+  "T_metrics": {
+    "M0": {
+      "n_total": 28391,
+      "n_af_total": 1781,
+      "n": 28370,
+      "k": 2515,
+      "n_af": 1778,
+      "k_fn": 182,
+      "n_nonaf": 26592,
+      "k_fp": 2333,
+      "coverage": 0.9992603289774928,
+      "R_FP": 0.08773315282791817,
+      "C_AF": 0.9983155530600786,
+      "abstention": 0.0007396710225071326,
+      "U_CP_R": 0.09085118272470473,
+      "U_CP_FN": 0.11218660048719442,
+      "machine_disagreement": 0.08864998237574903,
+      "machine_AF_as_non_AF": 0.10236220472440945,
+      "machine_AF_withheld": 0.0016844469399214246
+    },
+    "M2": {
+      "n_total": 28391,
+      "n_af_total": 1781,
+      "n": 26475,
+      "k": 1171,
+      "n_af": 1524,
+      "k_fn": 164,
+      "n_nonaf": 24951,
+      "k_fp": 1007,
+      "coverage": 0.932513824803635,
+      "R_FP": 0.04035910384353333,
+      "C_AF": 0.8556990454800674,
+      "abstention": 0.06748617519636504,
+      "U_CP_R": 0.045893692039897675,
+      "U_CP_FN": 0.11849339154912521,
+      "machine_disagreement": 0.044230406043437205,
+      "machine_AF_as_non_AF": 0.10761154855643044,
+      "machine_AF_withheld": 0.14430095451993263
+    },
+    "M3": {
+      "n_total": 28391,
+      "n_af_total": 1781,
+      "n": 22260,
+      "k": 982,
+      "n_af": 1297,
+      "k_fn": 140,
+      "n_nonaf": 20963,
+      "k_fp": 842,
+      "coverage": 0.7840512838575605,
+      "R_FP": 0.04016600677383962,
+      "C_AF": 0.7282425603593486,
+      "abstention": 0.21594871614243952,
+      "U_CP_R": 0.04593112989551095,
+      "U_CP_FN": 0.11981730616333137,
+      "machine_disagreement": 0.04411500449236298,
+      "machine_AF_as_non_AF": 0.1079414032382421,
+      "machine_AF_withheld": 0.27175743964065135
+    },
+    "M4": {
+      "n_total": 28391,
+      "n_af_total": 1781,
+      "n": 25317,
+      "k": 1164,
+      "n_af": 1411,
+      "k_fn": 120,
+      "n_nonaf": 23906,
+      "k_fp": 1044,
+      "coverage": 0.891726251276813,
+      "R_FP": 0.04367104492596001,
+      "C_AF": 0.7922515440763616,
+      "abstention": 0.10827374872318693,
+      "U_CP_R": 0.04770966274395144,
+      "U_CP_FN": 0.09535631859183914,
+      "machine_disagreement": 0.04597701149425287,
+      "machine_AF_as_non_AF": 0.08504606661941885,
+      "machine_AF_withheld": 0.20774845592363844
+    }
+  },
+  "paired_primary": {
+    "M3_minus_M2_coverage": -0.14846254094607447,
+    "ci95_low": -0.15293667007150152,
+    "ci95_high": -0.14405973724067486,
+    "lower_exceeds_2pp": false,
+    "n_paired": 28391
+  },
+  "reference_scope": "Same pinned parsing of explicit current AF versus sinus rhythm or atrial flutter as H3a. Rates are disagreement with machine interpretation, including the conditional machine-AF to model-non-AF rate.",
+  "device": "cuda"
+}

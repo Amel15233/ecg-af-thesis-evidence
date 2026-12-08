@@ -1,0 +1,9 @@
+check,passed
+frozen_model_and_code_checksums_match,True
+sealed_C_checksum_matches,True
+sealed_T_checksum_matches,True
+recorded_one_access_each,True
+recorded_C_before_T,True
+unchanged_fixture_accepted,True
+different_fixture_rejected,True
+missing_fixture_rejected,True

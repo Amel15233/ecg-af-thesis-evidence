@@ -1,0 +1,43 @@
+{
+  "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+  "C_flow": {
+    "selected": 40000,
+    "with_reference": 37892,
+    "without_reference": 2108,
+    "AF": 2317,
+    "reference_sha256": "66ec1f7ccebbb73d4e5645f45e811e7460cc1319c2bd988cf40955f776bbdc3d"
+  },
+  "policies": {
+    "M2": {
+      "tau": 0.7252895616206484,
+      "certified": true,
+      "start_index": 13,
+      "n_tested": 17,
+      "failure_reason": null
+    },
+    "M3": {
+      "tau": 0.8553435886878157,
+      "certified": true,
+      "start_index": 22,
+      "n_tested": 10,
+      "failure_reason": null
+    },
+    "M4": {
+      "tau": 0.3198927883893118,
+      "certified": true,
+      "start_index": 13,
+      "n_tested": 16,
+      "failure_reason": null
+    }
+  },
+  "C_delta": {
+    "M2": 0.05,
+    "M3": 0.05,
+    "M4": 0.1
+  },
+  "fixed_sequence_sha256": {
+    "M2": "33b25b5261766e88409fbfea8fa0ac1f9a5ffa3ff97c35291230afd0ebcf3808",
+    "M3": "7cc9c6fe4d90e7a543fd4a633d169e6fa0df180c33ad260120aff83a7aefe6ab",
+    "M4": "a0ab8c0ab6356725aa9f729d876b9ea6ebad3079f9930f704310e745781d621b"
+  }
+}

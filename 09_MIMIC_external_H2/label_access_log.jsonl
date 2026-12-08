@@ -1,0 +1,4 @@
+{"time_utc": "2026-12-07T06:06:16.250402+00:00", "stage": "C/T automated reference segregation", "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544"}
+{"time_utc": "2026-12-07T06:24:40.692867+00:00", "stage": "analysis opened reference", "split": "C", "reference": "MACHINE", "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544"}
+{"time_utc": "2026-12-07T09:27:34.891870+00:00", "stage": "analysis opened reference", "split": "T", "reference": "MACHINE", "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544"}
+{"time_utc": "2026-12-07T11:50:45.600809+00:00", "stage": "analysis opened reference", "split": "T", "reference": "MACHINE", "plan_sha256": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544"}

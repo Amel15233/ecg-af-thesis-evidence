@@ -1,0 +1,301 @@
+{
+  "status": "PASS_AGGREGATE_VERIFICATION",
+  "source_run": "thesis_v8_1_cinc_t2882_r1",
+  "result_run": "thesis_v8_1_cinc_t2882_r1_E10a_E10b_v1",
+  "source_plan_sha256_from_provenance": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+  "source_certificate_sha256_from_provenance": "67fd095b371b63047d63f352c5c07167abac569a9acacb494f5c50e7a50a182b",
+  "shared_files_sha256": {
+    "E10a_aggregate.csv": "10cb44b18c390eb2a55850b036b29f4b05aba2ca58a56828e0a022c8e6e41899",
+    "E10a_condition_results.csv": "7f16a6414e24a428f12b63b94a94be615492237a36fbe57955d878006464ca8d",
+    "E10b_aggregate.csv": "34e0b13b72ee6ebd60fdc6bb5d77a315218a672d0c821f2f1a9a5f79eea74a3c",
+    "E10b_random_condition_results.csv": "fb9acfabe6d5c8231b07afbed284c05ac55933bebc3ec2af32a06c2196d0a6b3",
+    "E10b_error_hiding_condition_results.csv": "80b0bfbc98ce9cc419e4fe51b657babce8b5d01548fcce117486d37332431f54",
+    "INPUTS_summary.json": "d21bf47009fcc38a6583fb4ba6ca96a02ea99f22a0815dc3b30d61e37544922b"
+  },
+  "E10a_condition_rows": 63,
+  "E10a_recomputed_summary_rows": 14,
+  "E10a_clean_E1_matched_policies": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "E10a_M3_clean": {
+    "conditions": 1,
+    "records_per_condition": 2882,
+    "conditions_with_provision": 1,
+    "conditions_R_above_0_05": 0,
+    "coverage_min": 0.7446217904233171,
+    "coverage_max": 0.7446217904233171,
+    "provided_error_min": 0.04613233923578751,
+    "provided_error_max": 0.04613233923578751,
+    "provided_AF_miss_min": 0.09090909090909091,
+    "provided_AF_miss_max": 0.09090909090909091
+  },
+  "E10a_M3_transformed": {
+    "conditions": 8,
+    "records_per_condition": 2882,
+    "conditions_with_provision": 8,
+    "conditions_R_above_0_05": 8,
+    "coverage_min": 0.4628730048577377,
+    "coverage_max": 0.9590562109646079,
+    "provided_error_min": 0.17320872274143304,
+    "provided_error_max": 1.0,
+    "provided_AF_miss_min": 0.2891566265060241,
+    "provided_AF_miss_max": 1.0
+  },
+  "E10a_M3_conditions": [
+    {
+      "condition": "control",
+      "coverage": 0.7446217904233171,
+      "provided_error": 0.04613233923578751,
+      "provided_AF_miss": 0.09090909090909091,
+      "conditions_R_above_0_05": false
+    },
+    {
+      "condition": "V01",
+      "coverage": 0.4628730048577377,
+      "provided_error": 0.4955022488755622,
+      "provided_AF_miss": 0.8695652173913043,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V02",
+      "coverage": 0.49236641221374045,
+      "provided_error": 0.5066948555320648,
+      "provided_AF_miss": 0.9195402298850575,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V03",
+      "coverage": 0.9552394170714782,
+      "provided_error": 1.0,
+      "provided_AF_miss": 1.0,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V04",
+      "coverage": 0.583969465648855,
+      "provided_error": 0.17647058823529413,
+      "provided_AF_miss": 0.36363636363636365,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V05",
+      "coverage": 0.9590562109646079,
+      "provided_error": 1.0,
+      "provided_AF_miss": 1.0,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V06",
+      "coverage": 0.7376821651630812,
+      "provided_error": 0.989181561618062,
+      "provided_AF_miss": 1.0,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V07",
+      "coverage": 0.7598889659958362,
+      "provided_error": 0.9849315068493151,
+      "provided_AF_miss": 1.0,
+      "conditions_R_above_0_05": true
+    },
+    {
+      "condition": "V08",
+      "coverage": 0.5569049271339348,
+      "provided_error": 0.17320872274143304,
+      "provided_AF_miss": 0.2891566265060241,
+      "conditions_R_above_0_05": true
+    }
+  ],
+  "E10b_random_condition_rows": 24,
+  "E10b_random_recomputed_summary_rows": 6,
+  "E10b_error_hiding_condition_rows": 24,
+  "E10b_error_hiding_recomputed_summary_rows": 6,
+  "E10b_error_hiding_main_policy_conditions": [
+    {
+      "policy": "M2",
+      "condition": "H01",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M2",
+      "condition": "H02",
+      "certified": 50,
+      "exceedances": 46
+    },
+    {
+      "policy": "M2",
+      "condition": "H03",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M2",
+      "condition": "H04",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M3",
+      "condition": "H01",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M3",
+      "condition": "H02",
+      "certified": 50,
+      "exceedances": 9
+    },
+    {
+      "policy": "M3",
+      "condition": "H03",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M3",
+      "condition": "H04",
+      "certified": 50,
+      "exceedances": 44
+    },
+    {
+      "policy": "M4",
+      "condition": "H01",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M4",
+      "condition": "H02",
+      "certified": 50,
+      "exceedances": 45
+    },
+    {
+      "policy": "M4",
+      "condition": "H03",
+      "certified": 50,
+      "exceedances": 50
+    },
+    {
+      "policy": "M4",
+      "condition": "H04",
+      "certified": 50,
+      "exceedances": 50
+    }
+  ],
+  "E10b": [
+    {
+      "policy": "B1_SGR",
+      "condition": "random_flip",
+      "repeats": 200,
+      "certified": 2,
+      "exceedances": 0,
+      "exceedance_fraction_among_certified": 0.0,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "B1_SGR",
+      "condition": "error_hiding",
+      "repeats": 200,
+      "certified": 200,
+      "exceedances": 125,
+      "exceedance_fraction_among_certified": 0.625,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "B2_CRC",
+      "condition": "random_flip",
+      "repeats": 200,
+      "certified": 200,
+      "exceedances": 63,
+      "exceedance_fraction_among_certified": 0.315,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "B2_CRC",
+      "condition": "error_hiding",
+      "repeats": 200,
+      "certified": 200,
+      "exceedances": 200,
+      "exceedance_fraction_among_certified": 1.0,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M1",
+      "condition": "random_flip",
+      "repeats": 200,
+      "certified": 0,
+      "exceedances": 0,
+      "exceedance_fraction_among_certified": null,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M1",
+      "condition": "error_hiding",
+      "repeats": 200,
+      "certified": 55,
+      "exceedances": 55,
+      "exceedance_fraction_among_certified": 1.0,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M2",
+      "condition": "random_flip",
+      "repeats": 200,
+      "certified": 2,
+      "exceedances": 0,
+      "exceedance_fraction_among_certified": 0.0,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M2",
+      "condition": "error_hiding",
+      "repeats": 200,
+      "certified": 200,
+      "exceedances": 196,
+      "exceedance_fraction_among_certified": 0.98,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M3",
+      "condition": "random_flip",
+      "repeats": 200,
+      "certified": 0,
+      "exceedances": 0,
+      "exceedance_fraction_among_certified": null,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M3",
+      "condition": "error_hiding",
+      "repeats": 200,
+      "certified": 200,
+      "exceedances": 153,
+      "exceedance_fraction_among_certified": 0.765,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M4",
+      "condition": "random_flip",
+      "repeats": 200,
+      "certified": 7,
+      "exceedances": 0,
+      "exceedance_fraction_among_certified": 0.0,
+      "checked_from_condition_rows": true
+    },
+    {
+      "policy": "M4",
+      "condition": "error_hiding",
+      "repeats": 200,
+      "certified": 200,
+      "exceedances": 195,
+      "exceedance_fraction_among_certified": 0.975,
+      "checked_from_condition_rows": true
+    }
+  ]
+}

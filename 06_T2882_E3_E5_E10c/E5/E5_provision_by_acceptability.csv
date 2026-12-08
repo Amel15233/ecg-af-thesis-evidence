@@ -1,0 +1,13 @@
+policy,original_C_certified,group,n,n_provided,provision_rate
+M0,,acceptable,773,773,1.0
+M1,False,acceptable,773,0,0.0
+E4_RawQ_only,False,acceptable,773,0,0.0
+E4_FiltQ_only,False,acceptable,773,0,0.0
+M2,True,acceptable,773,587,0.759379042690815
+M3,True,acceptable,773,556,0.7192755498059509
+M0,,unacceptable,225,150,0.6666666666666666
+M1,False,unacceptable,225,0,0.0
+E4_RawQ_only,False,unacceptable,225,0,0.0
+E4_FiltQ_only,False,unacceptable,225,0,0.0
+M2,True,unacceptable,225,79,0.3511111111111111
+M3,True,unacceptable,225,70,0.3111111111111111

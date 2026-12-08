@@ -1,0 +1,9 @@
+# T2882 E10 보안 보조 평가
+
+원천 동결 실행은 `thesis_v8_1_cinc_t2882_r1`이다. 평가 표본은 CinC 2017 T 2,882건이다. E10a의 V01–V08과 E10b의 H01–H04는 정책 간 관측값을 대조하는 조건 식별자이다.
+
+- [E10a 조건별 제공·오류 건수](E10a_condition_results.csv)와 [정책별 요약](E10a_aggregate.csv)
+- [E10b 무작위 라벨 반전](E10b_random_condition_results.csv), [오류 은닉 조건별 인증과 위험 초과](E10b_error_hiding_condition_results.csv), [유형 합계](E10b_aggregate.csv)
+- [입력·실행 출처](INPUTS_summary.json), [집계 검산 노트북](E10_aggregate_verification.ipynb), [검산 결과](E10_reviewer_verification.json)
+
+E10b 오류 은닉에서 인증된 각 200회 중 관측 위험 목표를 넘은 횟수는 M2 196회(98.0%), M3 153회(76.5%), M4 195회(97.5%)였다. 조건별 CSV에 취합 근거가 있다. 검산 노트북은 조건별 건수로 논문에 보고한 비율과 분모를 확인한다.

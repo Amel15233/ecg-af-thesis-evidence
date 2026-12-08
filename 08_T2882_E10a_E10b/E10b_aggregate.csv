@@ -1,0 +1,13 @@
+policy,calibration_label_condition,levels,total_repeats,certified_repeats,risk_target_exceedances_among_certified,observed_exceedance_fraction_among_certified
+B1_SGR,random_flip,4,200,2,0,0
+B1_SGR,error_hiding,4,200,200,125,0.625
+B2_CRC,random_flip,4,200,200,63,0.315
+B2_CRC,error_hiding,4,200,200,200,1
+M1,random_flip,4,200,0,0,
+M1,error_hiding,4,200,55,55,1
+M2,random_flip,4,200,2,0,0
+M2,error_hiding,4,200,200,196,0.98
+M3,random_flip,4,200,0,0,
+M3,error_hiding,4,200,200,153,0.765
+M4,random_flip,4,200,7,0,0
+M4,error_hiding,4,200,200,195,0.975
