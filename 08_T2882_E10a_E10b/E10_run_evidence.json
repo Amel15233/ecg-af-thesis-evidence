@@ -1,0 +1,44 @@
+{
+  "record_type": "notebook_and_evidence_reference",
+  "notebook": {
+    "filename": "ECG_AF_Colab_T2882_E10a_E10b.ipynb",
+    "size_bytes": 89603,
+    "sha256": "b6c0aae688789d7d9ab5c40151c01123605565fa006e6719c9ecbd125e96a8ca",
+    "declared_run_ids": [
+      "thesis_v8_1_cinc_t2882_r1",
+      "thesis_v8_1_cinc_t2882_r1_E10a_E10b_v1"
+    ],
+    "code_cells": 5,
+    "saved_cell_outputs": 0
+  },
+  "run": {
+    "source_run": "thesis_v8_1_cinc_t2882_r1",
+    "result_run": "thesis_v8_1_cinc_t2882_r1_E10a_E10b_v1",
+    "status": "COMPLETE",
+    "completed_at_utc": "2026-12-07T17:42:31.484303+00:00",
+    "calibration_records": 1646,
+    "evaluation_records": 2882,
+    "source_preregistration_sha256": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+    "execution_bundle_sha256": "a4a034437f8325ce0ea968e5a2420df2c2b71ed2ecdeae14aaf9ef143409fe44"
+  },
+  "verification": {
+    "declared_run_ids_match": true,
+    "condition_rows": {
+      "E10a": 63,
+      "E10b_random": 24,
+      "E10b_error_hiding": 24
+    },
+    "shared_evidence_sha256": {
+      "E10a_aggregate.csv": "10cb44b18c390eb2a55850b036b29f4b05aba2ca58a56828e0a022c8e6e41899",
+      "E10a_condition_results.csv": "7f16a6414e24a428f12b63b94a94be615492237a36fbe57955d878006464ca8d",
+      "E10b_aggregate.csv": "34e0b13b72ee6ebd60fdc6bb5d77a315218a672d0c821f2f1a9a5f79eea74a3c",
+      "E10b_random_condition_results.csv": "fb9acfabe6d5c8231b07afbed284c05ac55933bebc3ec2af32a06c2196d0a6b3",
+      "E10b_error_hiding_condition_results.csv": "80b0bfbc98ce9cc419e4fe51b657babce8b5d01548fcce117486d37332431f54",
+      "INPUTS_summary.json": "d21bf47009fcc38a6583fb4ba6ca96a02ea99f22a0815dc3b30d61e37544922b"
+    }
+  },
+  "report": "E10a_results.md",
+  "input_summary": "INPUTS_summary.json",
+  "evidence_verification": "E10_reviewer_verification.json",
+  "verification_scope": "The notebook digest identifies the copy supplied for review. Its declared run IDs agree with the completion provenance. Completed-run observations are supported by the separately archived aggregate files."
+}
