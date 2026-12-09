@@ -1,0 +1,3 @@
+policy,comparison,T_coverage_difference_pp,ci95_low_pp,ci95_high_pp,T_n_paired,both_C_certified
+M3_without_Q,M3,14.846254094607447,14.413018209996126,15.307755979007432,28391,True
+M3_without_Q,M2,0.0,0.0,0.0,28391,True

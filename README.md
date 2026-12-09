@@ -16,3 +16,7 @@
 
 - [외부 H2 OSF 사전등록 DOI](https://doi.org/10.17605/OSF.IO/B9XQN)
 - [PhysioNet MIMIC-IV-ECG v1.0 공식 배포](https://physionet.org/content/mimic-iv-ecg/1.0/)
+
+## 후속 분석 공개 증빙
+
+[2026년 12월 후속 실험 5묶음](10_followup_experiments/README.md)에 집계, 표·그림, 분석 계획과 편차 기록을 정리했다.

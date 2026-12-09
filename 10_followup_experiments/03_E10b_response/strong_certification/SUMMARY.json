@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "analysis_status": "사후 탐색",
+  "original_baseline_reproduced": true,
+  "run_identity": {
+    "source_run": "thesis_v8_1_cinc_t2882_r1",
+    "input_sha256": {
+      "preregistration.json": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+      "d1/certificate.json": "67fd095b371b63047d63f352c5c07167abac569a9acacb494f5c50e7a50a182b",
+      "d1/manifest_public.csv": "7e19a0b4b278d767ec25bfd60312a1f8411d04d5de077c3ce700470a0ee4ad92",
+      "d1/systems/A0/C_scored.csv": "6d2cd6b842e3311e2bde50fe4157941fc1b4154bf7a5b5024f53574c595aead8",
+      "d1/systems/A0/T_scored.csv": "18d2c9170e03186afb3807ef27dee852dd0b43e4607c3faadd2d79a4f9c3ebb0"
+    },
+    "followup_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+    "implementation_sha256": "b36071325824f2d800c043fbf2228e4971f64284c3a28b54210703f4ae1e3a1f",
+    "development_repeats_per_rate": 200
+  },
+  "n_C": 1646,
+  "n_T": 2882,
+  "n_AF_T": 265,
+  "label_error_budget": 9,
+  "alpha_R": 0.05,
+  "alpha_FN": 0.15,
+  "delta": 0.1,
+  "runtime_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  },
+  "summary_rows": 15,
+  "trial_rows": 6000,
+  "completed_at_utc": "2026-12-08T16:29:44.147855+00:00",
+  "output_sha256": {
+    "baseline_reproduction.csv": "4f4cb407b95c2063fed0a3e8909a019c6a794b13369c3bff0ca1814911a30956",
+    "E10b_defense_development_C.csv": "0290cfe7953bd5d7a139718a4c9d75ace4e91c23d1b1fed92a1b4d294f288550",
+    "E10b_defense_condition_log.csv": "2c4939cd93cc149b6de97f27540c7f7a6d8c9f8e569e3e603888423dadf9c3e2",
+    "E10b_defense_paired_summary.csv": "31b61a8a6c6e8304948f04263ea00cf2a9149a0ca3ceb0c57d88c28390fc3822",
+    "ANALYSIS_PLAN.json": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+    "implementation_record.json": "43200afdbaf00c551488e7ee7ea05004e238c01df23ba4f124adcbd6641bd844"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETE",
+  "analysis_status": "사후 탐색",
+  "original_baseline_reproduced": true,
+  "run_identity": {
+    "source_run": "thesis_v8_1_cinc_t2882_r1",
+    "input_sha256": {
+      "preregistration.json": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+      "d1/certificate.json": "67fd095b371b63047d63f352c5c07167abac569a9acacb494f5c50e7a50a182b",
+      "d1/manifest_public.csv": "7e19a0b4b278d767ec25bfd60312a1f8411d04d5de077c3ce700470a0ee4ad92",
+      "d1/systems/A0/C_scored.csv": "6d2cd6b842e3311e2bde50fe4157941fc1b4154bf7a5b5024f53574c595aead8",
+      "d1/systems/A0/T_scored.csv": "18d2c9170e03186afb3807ef27dee852dd0b43e4607c3faadd2d79a4f9c3ebb0"
+    },
+    "plan_sha256": "f3d41aae3ea0b5f9f0e743bf612919663e882dd5f6b4ef5fc29dbff62045f1b3",
+    "implementation_sha256": "0757b4b4904140868581dff57869869d7820af9d5ea57dfb5ef397c3d4cf6e3e"
+  },
+  "n_C": 1646,
+  "n_T": 2882,
+  "n_AF_T": 265,
+  "alpha_R": 0.05,
+  "alpha_FN": 0.15,
+  "delta": 0.1,
+  "audit_decision": {
+    "0.0": {
+      "rho": 0.0,
+      "m": 150,
+      "c": 0,
+      "development_criterion_met": true,
+      "clean_false_alarm_exact": 0.0
+    },
+    "0.005": {
+      "rho": 0.005,
+      "m": 600,
+      "c": 6,
+      "development_criterion_met": true,
+      "clean_false_alarm_exact": 0.03313009997238181
+    }
+  },
+  "runtime_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  },
+  "completed_at_utc": "2026-12-08T17:28:11.260084+00:00",
+  "output_sha256": {
+    "baseline_reproduction.csv": "ba0f708271bba90bacc09b68683373017228a9c844e8d649a52fc46a769d76d8",
+    "E10b_audit_development.csv": "6665a8307a0f845b42709948090f6152dc8ce12707e528a559e2f646f3a284cf",
+    "E10b_audit_decision.json": "7b9f2bf80491d16dec4ced9cc2815a141473cedc26dd7ac2366c115c315073d0",
+    "E10b_audit_condition_log.csv": "0d547aa9d9e8885f89bdf3e33f98aaded31ae34b729e45d957a399888841a181",
+    "E10b_audit_summary.csv": "85c821081fe891ab5986b7106775893e99b0afc4c1f3d46871cb11d3000e3b84",
+    "ANALYSIS_PLAN_E10b_audit.json": "f3d41aae3ea0b5f9f0e743bf612919663e882dd5f6b4ef5fc29dbff62045f1b3"
+  }
+}

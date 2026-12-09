@@ -1,0 +1,37 @@
+{
+  "analysis_status": "사후 탐색",
+  "reference": "MACHINE",
+  "original_H2_status": "H2_COVERAGE_SUPERIORITY_NOT_SHOWN",
+  "original_H2_reproduced": true,
+  "original_H2_paired": {
+    "M3_minus_M2_coverage": -0.14846254094607447,
+    "ci95_low": -0.15293667007150152,
+    "ci95_high": -0.14405973724067486
+  },
+  "verified_inputs_sha256": {
+    "external_H2_plan": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+    "external_H2_cohort": "3b76211ca81ec6db1f14fa75e561680d1997d5bca26881995e9cd75a5341dd15",
+    "original_summary": "b244f1f1ef33387b6c4f76f3874d49ed37f3201c135490b57bbc6ff4f54def89",
+    "original_C_certificate": "3accb4e8f1cb2709952b4ecc8c70a29fed2704c75230a5048f2d60da33e2d2b6",
+    "ordered_C_score_batch_hashes": "65daf4251b7ca0b3f299acb1578364b988dcdc80c49a205970275f6b7ac149fc",
+    "ordered_T_score_batch_hashes": "c161230cb0c5388109c361a6ca8364e8225f5221c9750a4d163b0cfe8d8b2873"
+  },
+  "observed_settings": 8,
+  "C_bootstrap_repeats": 1000,
+  "runtime_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  },
+  "implementation_sha256": "7bc4013171e134162f10b84fc4ddd5243ffeaa523f8b7ef5914e569859c49efc",
+  "followup_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+  "output_sha256": {
+    "baseline_reproduction.csv": "4437cea4d33454402269d8e57d3955d685c31f2a0416cf34a0885741f95928b6",
+    "risk_grid_CT.csv": "b9fce29b4b55a096a2d95f05550107dc91f92f2f6929299b6c7b6da95ccba6f1",
+    "AF_disposition_T.csv": "d5e82592d30a983fb5c225c0dfeee83e4ecaafaa422b31e1a9f0dbd4e74ee1c6",
+    "risk_grid_policy_comparisons.csv": "f8809b316235094566481a78e6259a7efddb68c4a19a32a93ffe4cc961132493",
+    "risk_grid_C_resampling.csv": "c6b1a3dfbbcf3d68591a4b47ad04c994ad419fbf358254ad488666b21709c039",
+    "ANALYSIS_PLAN.json": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e"
+  },
+  "completed_at_utc": "2026-12-08T06:23:15.910990+00:00"
+}

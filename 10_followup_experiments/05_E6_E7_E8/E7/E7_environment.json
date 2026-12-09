@@ -1,0 +1,24 @@
+{
+  "device": "CPU",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "threads": 1,
+  "batch_size": 1,
+  "n": 100,
+  "warmup": 5,
+  "peak_process_RSS_MiB": 767.51953125,
+  "RSS_scope": "Whole Colab Python process at E7 completion",
+  "sample": "First 105 usable frozen CinC 2017 V records",
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "wfdb": "4.3.0",
+    "joblib": "1.6.0",
+    "cuda": true,
+    "cudnn_deterministic": false
+  }
+}

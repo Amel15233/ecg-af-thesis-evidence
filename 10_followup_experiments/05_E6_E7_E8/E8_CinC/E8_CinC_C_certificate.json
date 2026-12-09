@@ -1,0 +1,33 @@
+{
+  "unchanged_reference_only": {
+    "M1": {
+      "tau": null,
+      "certified": false,
+      "start_index": 4,
+      "n_tested": 1,
+      "failure_reason": "RISK_ABOVE_TARGET_AT_START"
+    },
+    "M2": {
+      "tau": 0.570756652123867,
+      "certified": true,
+      "start_index": 13,
+      "n_tested": 14,
+      "failure_reason": null
+    },
+    "M3": {
+      "tau": 0.5367576108611484,
+      "certified": true,
+      "start_index": 22,
+      "n_tested": 4,
+      "failure_reason": null
+    },
+    "M4": {
+      "tau": 0.1741855566439372,
+      "certified": true,
+      "start_index": 13,
+      "n_tested": 9,
+      "failure_reason": null
+    }
+  },
+  "reference_v1_sha256": "8575c3c4ebc43aedac23efd5861c292be9343b8b680e163f8925a7ad85779907"
+}

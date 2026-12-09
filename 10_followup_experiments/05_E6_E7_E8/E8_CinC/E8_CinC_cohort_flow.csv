@@ -1,0 +1,4 @@
+analysis,baseline_n,variant_n,common_n,removed_n,added_n,windows_scored
+V1_V3_unchanged_fixed_tau,2882,2823,2823,59,0,
+V1_V3_unchanged_C,1646,1610,1610,36,0,
+full_record_vs_center_10s_no_recertification,2882,2636,2636,246,0,15617.0

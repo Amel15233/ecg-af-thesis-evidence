@@ -1,0 +1,13 @@
+﻿cohort,partition,scenario,assumed_machine_sensitivity,assumed_machine_specificity,n_joint_strata,n_incompatible_strata,n_records_in_incompatible_strata,min_observed_machine_AF_fraction,max_observed_machine_AF_fraction,joint_stratum_result
+H3a,primary_pair,machine_baseline,1.0,1.0,7,0,0,0.003966230381324721,0.7056883759274526,COMPATIBLE
+H3a,primary_pair,mild_assumption,0.95,0.995,7,1,17649,0.003966230381324721,0.7056883759274526,INCOMPATIBLE
+H3a,primary_pair,moderate_assumption,0.9,0.99,7,2,22056,0.003966230381324721,0.7056883759274526,INCOMPATIBLE
+H3a,primary_pair,literature_2025_assumption,0.78,0.97,7,3,24473,0.003966230381324721,0.7056883759274526,INCOMPATIBLE
+external_H2,primary_pair,machine_baseline,1.0,1.0,9,0,0,0.006603117863171483,0.6183995645073489,COMPATIBLE
+external_H2,primary_pair,mild_assumption,0.95,0.995,9,0,0,0.006603117863171483,0.6183995645073489,COMPATIBLE
+external_H2,primary_pair,moderate_assumption,0.9,0.99,9,2,24108,0.006603117863171483,0.6183995645073489,INCOMPATIBLE
+external_H2,primary_pair,literature_2025_assumption,0.78,0.97,9,2,24108,0.006603117863171483,0.6183995645073489,INCOMPATIBLE
+external_H2,M4_descriptive,machine_baseline,1.0,1.0,5,0,0,0.005221477678182926,0.5528907922912205,COMPATIBLE
+external_H2,M4_descriptive,mild_assumption,0.95,0.995,5,0,0,0.005221477678182926,0.5528907922912205,COMPATIBLE
+external_H2,M4_descriptive,moderate_assumption,0.9,0.99,5,1,22982,0.005221477678182926,0.5528907922912205,INCOMPATIBLE
+external_H2,M4_descriptive,literature_2025_assumption,0.78,0.97,5,1,22982,0.005221477678182926,0.5528907922912205,INCOMPATIBLE

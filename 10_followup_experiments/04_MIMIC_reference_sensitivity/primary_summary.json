@@ -1,0 +1,117 @@
+{
+  "status": "COMPLETE",
+  "analysis_status": "사후 탐색",
+  "branch": "literature_scenarios_machine_reference",
+  "original_baselines_reproduced": true,
+  "original_pair_results": {
+    "H3a": {
+      "left": "M3_target",
+      "right": "M3_source",
+      "T_coverage_difference_pp": 11.507783126603185,
+      "original_pair": {
+        "delta": 0.11507783126603184,
+        "low": 0.11145771109315156,
+        "high": 0.11901419586071191
+      },
+      "original_status": "PRESPECIFIED_RULE_MET_AGAINST_MACHINE"
+    },
+    "external_H2": {
+      "left": "M3",
+      "right": "M2",
+      "T_coverage_difference_pp": -14.846254094607447,
+      "original_pair": {
+        "M3_minus_M2_coverage": -0.14846254094607447,
+        "ci95_low": -0.15293667007150152,
+        "ci95_high": -0.14405973724067486,
+        "lower_exceeds_2pp": false,
+        "n_paired": 28391
+      },
+      "original_status": "H2_COVERAGE_SUPERIORITY_NOT_SHOWN"
+    }
+  },
+  "input_sha256": {
+    "H3a": {
+      "preregistration": "8dafeee94582d97b01fa3e3850d7d6655cbc3035e3d365545357e21c72e1ba6a",
+      "summary": "5f35ef00dcdec86db8f5bcedc92cafd811517c23a8cd574b2907fe1a13d2ea6f",
+      "certificate": "10c65a6e0c083fd7e8156af9e258e0878e61ab537cd1d283921c0f21085029c5",
+      "cohort": "1f1dd2ea6ef6cc2ad251e6390d92a6d172b040032e0e15f63d019a841bf6e69f",
+      "T_reference": "f8bfd7037b899007affd8712cbf2df053df2905a99df945c631a889eb0b57c37",
+      "ordered_T_batches": "028f02761c9c426b642bade138cc687aabbc6e70ece761adfa9109841603a2f9"
+    },
+    "external_H2": {
+      "preregistration": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+      "summary": "b244f1f1ef33387b6c4f76f3874d49ed37f3201c135490b57bbc6ff4f54def89",
+      "certificate": "3accb4e8f1cb2709952b4ecc8c70a29fed2704c75230a5048f2d60da33e2d2b6",
+      "cohort": "3b76211ca81ec6db1f14fa75e561680d1997d5bca26881995e9cd75a5341dd15",
+      "T_reference": "8ac9f44cc0fd039b7f87bf28997e0592c8c74788dbd2f3788298e6a215c230d4",
+      "ordered_T_batches": "c161230cb0c5388109c361a6ca8364e8225f5221c9750a4d163b0cfe8d8b2873"
+    }
+  },
+  "joint_strata": "model prediction and joint provision of the two primary policies; H2 M4 uses its own descriptive partition; missing prediction is a withheld stratum",
+  "scenario_source_doi": "10.1016/j.jelectrocard.2025.154147",
+  "interpretation": "Scenario estimates under nondifferential reference misclassification. Original decisions remain historical.",
+  "followup_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+  "implementation_sha256": "4e91ebc93c3b5bed791287c9a243ff5ae92145fddde47bf37fec6500dd490a43",
+  "run_identity": {
+    "status": "COMPLETE",
+    "analysis_status": "사후 탐색",
+    "branch": "literature_scenarios_machine_reference",
+    "original_baselines_reproduced": true,
+    "original_pair_results": {
+      "H3a": {
+        "left": "M3_target",
+        "right": "M3_source",
+        "T_coverage_difference_pp": 11.507783126603185,
+        "original_pair": {
+          "delta": 0.11507783126603184,
+          "low": 0.11145771109315156,
+          "high": 0.11901419586071191
+        },
+        "original_status": "PRESPECIFIED_RULE_MET_AGAINST_MACHINE"
+      },
+      "external_H2": {
+        "left": "M3",
+        "right": "M2",
+        "T_coverage_difference_pp": -14.846254094607447,
+        "original_pair": {
+          "M3_minus_M2_coverage": -0.14846254094607447,
+          "ci95_low": -0.15293667007150152,
+          "ci95_high": -0.14405973724067486,
+          "lower_exceeds_2pp": false,
+          "n_paired": 28391
+        },
+        "original_status": "H2_COVERAGE_SUPERIORITY_NOT_SHOWN"
+      }
+    },
+    "input_sha256": {
+      "H3a": {
+        "preregistration": "8dafeee94582d97b01fa3e3850d7d6655cbc3035e3d365545357e21c72e1ba6a",
+        "summary": "5f35ef00dcdec86db8f5bcedc92cafd811517c23a8cd574b2907fe1a13d2ea6f",
+        "certificate": "10c65a6e0c083fd7e8156af9e258e0878e61ab537cd1d283921c0f21085029c5",
+        "cohort": "1f1dd2ea6ef6cc2ad251e6390d92a6d172b040032e0e15f63d019a841bf6e69f",
+        "T_reference": "f8bfd7037b899007affd8712cbf2df053df2905a99df945c631a889eb0b57c37",
+        "ordered_T_batches": "028f02761c9c426b642bade138cc687aabbc6e70ece761adfa9109841603a2f9"
+      },
+      "external_H2": {
+        "preregistration": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+        "summary": "b244f1f1ef33387b6c4f76f3874d49ed37f3201c135490b57bbc6ff4f54def89",
+        "certificate": "3accb4e8f1cb2709952b4ecc8c70a29fed2704c75230a5048f2d60da33e2d2b6",
+        "cohort": "3b76211ca81ec6db1f14fa75e561680d1997d5bca26881995e9cd75a5341dd15",
+        "T_reference": "8ac9f44cc0fd039b7f87bf28997e0592c8c74788dbd2f3788298e6a215c230d4",
+        "ordered_T_batches": "c161230cb0c5388109c361a6ca8364e8225f5221c9750a4d163b0cfe8d8b2873"
+      }
+    },
+    "joint_strata": "model prediction and joint provision of the two primary policies; H2 M4 uses its own descriptive partition; missing prediction is a withheld stratum",
+    "scenario_source_doi": "10.1016/j.jelectrocard.2025.154147",
+    "interpretation": "Scenario estimates under nondifferential reference misclassification. Original decisions remain historical.",
+    "followup_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+    "implementation_sha256": "4e91ebc93c3b5bed791287c9a243ff5ae92145fddde47bf37fec6500dd490a43"
+  },
+  "completed_at_utc": "2026-12-08T18:58:37.380336+00:00",
+  "output_sha256": {
+    "ANALYSIS_PLAN.json": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+    "baseline_reproduction.csv": "45ad0cc14b1ca0f32cf1ae707fcaf563c17edc30c5f843bec0d8a26845b1066b",
+    "reference_sensitivity_H3a_H2.csv": "c0373b5ecc2b300b0f7be781969ddc484248b5806b19cc4017d62c4dc49b08cb",
+    "scenario_diagnostics.csv": "0ef2809dcc76e8b9e76eacca564626e3ce9a2e3ca27cc3911ff8024c0a5ca961"
+  }
+}

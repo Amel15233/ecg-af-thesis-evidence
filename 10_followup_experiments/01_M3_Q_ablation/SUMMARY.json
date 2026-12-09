@@ -1,0 +1,23 @@
+{
+  "analysis_status": "사후 탐색",
+  "original_H2_status": "H2_COVERAGE_SUPERIORITY_NOT_SHOWN",
+  "original_H2_paired": {
+    "M3_minus_M2_coverage": -0.14846254094607447,
+    "ci95_low": -0.15293667007150152,
+    "ci95_high": -0.14405973724067486
+  },
+  "n_C": 37892,
+  "n_T": 28391,
+  "inputs_sha256": "4505f5ab0fc71205282a0d4c7f8dc1d1fde82cd4ad27eba4b5fe6e6ffb588e2b",
+  "score_replay_absolute_tolerance": 0.0001,
+  "device": "cuda",
+  "files_sha256": {
+    "Q_ablation_CT.csv": "a94e8e335e9b9f5b3d2a94c63838aba44d5d504926aa9a4914c207ea50d02d21",
+    "Q_ablation_paired_T.csv": "a35d68b005f563bede16b4a15772046f63e28596c58a10b98fc94ffb445e9f29",
+    "M2_M3_C_first_failure.csv": "cab94c1afe17ca5d6f6243c81a75d2c6a851103a5d795ac5f35f9cbfd54c8579",
+    "Q_ablation_C_sequence.csv": "66d201b779f53376e086534a68e3501f92a99d61691be97ced68dcd8853fe938",
+    "Q_U_distributions.csv": "6339aa57397e78b1719f35f31efc8813fe46732b4605a73a197f2e832f38fb33",
+    "replay_verification.csv": "a5b68010d41767979a79402c2a784c543383c69807fd42c4516452f2d63dbc30",
+    "Q_U_distribution_figure.png": "8b995d89eae02fe6eea2a997095780580cce385dd5e1d08bce808292fbdeaedc"
+  }
+}

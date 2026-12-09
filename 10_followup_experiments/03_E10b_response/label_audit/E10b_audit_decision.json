@@ -1,0 +1,16 @@
+{
+  "0.0": {
+    "rho": 0.0,
+    "m": 150,
+    "c": 0,
+    "development_criterion_met": true,
+    "clean_false_alarm_exact": 0.0
+  },
+  "0.005": {
+    "rho": 0.005,
+    "m": 600,
+    "c": 6,
+    "development_criterion_met": true,
+    "clean_false_alarm_exact": 0.03313009997238181
+  }
+}

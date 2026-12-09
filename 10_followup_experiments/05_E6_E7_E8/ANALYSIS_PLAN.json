@@ -1,0 +1,11 @@
+{
+  "analysis_status": "사후 탐색",
+  "source_run": "thesis_v8_1_cinc_t2882_r1",
+  "source_preregistration_sha256": "2bad345478ac4bad96921f89d466ff210f51d396cf4d7041199c463c01a45cd6",
+  "E6": "PTB-XL v1.0.3 Lead I 500 Hz, original eligibility and split, M0–M4 by sex and age. Compare frozen source tau and PTB calibration-only LTT tau. Group estimates are descriptive.",
+  "E7": "First 105 usable fixed CinC 2017 V records in manifest order, CPU one thread, five warmups, 100 single-record measurements, local files, include all A0 risk scores and M0–M4 decisions.",
+  "E8_CinC_labels": "Compare full V3 with records unchanged from V1 to V3 using V3 labels. Reapply frozen LTT grids to unchanged C only. Report both fixed and re-certified thresholds.",
+  "E8_CinC_windows": "T with raw length >=25 s. Compare original center 10 s with consecutive 10 s windows at 5 s strides plus the final end-aligned window. Use mean calibrated AF probability and maximum policy score across windows. Any invalid window forces abstention. Transferred source thresholds are descriptive for this aggregation.",
+  "E8_PTB": "On PTB, restrict T to validated_by_human or count AFLT (including AFIB+AFLT) as positive in both C and T under otherwise identical eligibility. Retain frozen weights; re-certify on alternate C only.",
+  "scope": "PTB-XL E6 and exploratory E7/E8. Does not substitute for MIMIC subgroup analysis or alter external H2. Continuous D6 abstention and retraining under alternate target labels are outside this run."
+}

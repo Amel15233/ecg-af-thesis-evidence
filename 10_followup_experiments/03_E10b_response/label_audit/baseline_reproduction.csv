@@ -1,0 +1,4 @@
+policy,C_threshold,C_n_tested,T_n_provided,T_n_wrong,T_n_AF_provided,T_n_AF_missed,T_coverage,T_R,T_R_FN,wrongful_certification,wrongful_R,wrongful_FN,certified_targets_met,certified_risk_undefined,original_reproduced
+M2,0.43548449023081703,10,2070,99,157,7,0.7182512144344205,0.04782608695652174,0.044585987261146494,False,False,False,True,False,True
+M3,0.4692690100717764,2,2146,99,154,14,0.7446217904233171,0.04613233923578751,0.09090909090909091,False,False,False,True,False,True
+M4,0.14329651153841905,7,1870,86,153,6,0.648854961832061,0.045989304812834225,0.0392156862745098,False,False,False,True,False,True

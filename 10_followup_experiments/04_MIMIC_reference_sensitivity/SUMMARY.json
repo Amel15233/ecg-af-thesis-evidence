@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "analysis_status": "사후 탐색",
+  "branch": "reference_bounds_machine_reference",
+  "original_baselines_reproduced": true,
+  "input_sha256": {
+    "H3a": {
+      "preregistration": "8dafeee94582d97b01fa3e3850d7d6655cbc3035e3d365545357e21c72e1ba6a",
+      "summary": "5f35ef00dcdec86db8f5bcedc92cafd811517c23a8cd574b2907fe1a13d2ea6f",
+      "certificate": "10c65a6e0c083fd7e8156af9e258e0878e61ab537cd1d283921c0f21085029c5",
+      "cohort": "1f1dd2ea6ef6cc2ad251e6390d92a6d172b040032e0e15f63d019a841bf6e69f",
+      "T_reference": "f8bfd7037b899007affd8712cbf2df053df2905a99df945c631a889eb0b57c37",
+      "ordered_T_batches": "028f02761c9c426b642bade138cc687aabbc6e70ece761adfa9109841603a2f9"
+    },
+    "external_H2": {
+      "preregistration": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+      "summary": "b244f1f1ef33387b6c4f76f3874d49ed37f3201c135490b57bbc6ff4f54def89",
+      "certificate": "3accb4e8f1cb2709952b4ecc8c70a29fed2704c75230a5048f2d60da33e2d2b6",
+      "cohort": "3b76211ca81ec6db1f14fa75e561680d1997d5bca26881995e9cd75a5341dd15",
+      "T_reference": "8ac9f44cc0fd039b7f87bf28997e0592c8c74788dbd2f3788298e6a215c230d4",
+      "ordered_T_batches": "c161230cb0c5388109c361a6ca8364e8225f5221c9750a4d163b0cfe8d8b2873"
+    }
+  },
+  "prior_reference_sensitivity_summary_sha256": "436fd19639874094ce85d3630d67cac90095b8492d1da7ad1f8da6f9276d4871",
+  "prior_estimates_inside_bounds": 8,
+  "plan_sha256": "d6ed88287af6691afee494a97d469c5253bb524b80a0d9a40708963ce740c04f",
+  "followup_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+  "implementation_sha256": "a12aec34a11cde60674a77a7c9241f1abb9930c21b62a74b1187a0f2540f6230",
+  "core_implementation_sha256": "4e91ebc93c3b5bed791287c9a243ff5ae92145fddde47bf37fec6500dd490a43",
+  "scenario_source_doi": "10.1016/j.jelectrocard.2025.154147",
+  "interpretation": "Bounds and tipping points under cohort-level machine error assumptions; no per-stratum nondifferential assumption. Original decisions unchanged.",
+  "run_identity": {
+    "status": "COMPLETE",
+    "analysis_status": "사후 탐색",
+    "branch": "reference_bounds_machine_reference",
+    "original_baselines_reproduced": true,
+    "input_sha256": {
+      "H3a": {
+        "preregistration": "8dafeee94582d97b01fa3e3850d7d6655cbc3035e3d365545357e21c72e1ba6a",
+        "summary": "5f35ef00dcdec86db8f5bcedc92cafd811517c23a8cd574b2907fe1a13d2ea6f",
+        "certificate": "10c65a6e0c083fd7e8156af9e258e0878e61ab537cd1d283921c0f21085029c5",
+        "cohort": "1f1dd2ea6ef6cc2ad251e6390d92a6d172b040032e0e15f63d019a841bf6e69f",
+        "T_reference": "f8bfd7037b899007affd8712cbf2df053df2905a99df945c631a889eb0b57c37",
+        "ordered_T_batches": "028f02761c9c426b642bade138cc687aabbc6e70ece761adfa9109841603a2f9"
+      },
+      "external_H2": {
+        "preregistration": "6caf18c5064e712ab0f4472c4ddc5630722c75b32e9ba1878cefe942fb239544",
+        "summary": "b244f1f1ef33387b6c4f76f3874d49ed37f3201c135490b57bbc6ff4f54def89",
+        "certificate": "3accb4e8f1cb2709952b4ecc8c70a29fed2704c75230a5048f2d60da33e2d2b6",
+        "cohort": "3b76211ca81ec6db1f14fa75e561680d1997d5bca26881995e9cd75a5341dd15",
+        "T_reference": "8ac9f44cc0fd039b7f87bf28997e0592c8c74788dbd2f3788298e6a215c230d4",
+        "ordered_T_batches": "c161230cb0c5388109c361a6ca8364e8225f5221c9750a4d163b0cfe8d8b2873"
+      }
+    },
+    "prior_reference_sensitivity_summary_sha256": "436fd19639874094ce85d3630d67cac90095b8492d1da7ad1f8da6f9276d4871",
+    "prior_estimates_inside_bounds": 8,
+    "plan_sha256": "d6ed88287af6691afee494a97d469c5253bb524b80a0d9a40708963ce740c04f",
+    "followup_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+    "implementation_sha256": "a12aec34a11cde60674a77a7c9241f1abb9930c21b62a74b1187a0f2540f6230",
+    "core_implementation_sha256": "4e91ebc93c3b5bed791287c9a243ff5ae92145fddde47bf37fec6500dd490a43",
+    "scenario_source_doi": "10.1016/j.jelectrocard.2025.154147",
+    "interpretation": "Bounds and tipping points under cohort-level machine error assumptions; no per-stratum nondifferential assumption. Original decisions unchanged."
+  },
+  "completed_at_utc": "2026-12-08T19:17:36.279387+00:00",
+  "output_sha256": {
+    "ANALYSIS_PLAN_reference_bounds.json": "d6ed88287af6691afee494a97d469c5253bb524b80a0d9a40708963ce740c04f",
+    "baseline_reproduction.csv": "45ad0cc14b1ca0f32cf1ae707fcaf563c17edc30c5f843bec0d8a26845b1066b",
+    "risk_bounds_H3a_H2.csv": "01d910b1c7c9550642d897bb4dbc1d7e59fd7b27e6fa8be6cce58bea3977bd0d",
+    "scenario_totals.csv": "f7a4dad2d5c0e4d9de78267e311a420021c3a6cd3a49ed9f244a1e28f47e1e15",
+    "tipping_point_H3a_H2.csv": "511098d2a54ed6df12a055316e5994ad60aa7765ac519d3d38f24da31a5d0422"
+  }
+}

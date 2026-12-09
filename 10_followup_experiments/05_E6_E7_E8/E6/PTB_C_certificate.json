@@ -1,0 +1,30 @@
+{
+  "M1": {
+    "tau": null,
+    "certified": false,
+    "start_index": 4,
+    "n_tested": 1,
+    "failure_reason": "ZERO_DENOMINATOR_AT_START"
+  },
+  "M2": {
+    "tau": 0.7898375103914024,
+    "certified": true,
+    "start_index": 13,
+    "n_tested": 18,
+    "failure_reason": null
+  },
+  "M3": {
+    "tau": 0.8553435886878157,
+    "certified": true,
+    "start_index": 22,
+    "n_tested": 10,
+    "failure_reason": null
+  },
+  "M4": {
+    "tau": 0.3198927883893118,
+    "certified": true,
+    "start_index": 13,
+    "n_tested": 16,
+    "failure_reason": null
+  }
+}

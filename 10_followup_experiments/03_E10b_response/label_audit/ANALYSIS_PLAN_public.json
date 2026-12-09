@@ -1,0 +1,137 @@
+{
+  "plan_version": "1.0",
+  "plan_date_kst": "2026-12-09",
+  "analysis_status": "사후 탐색",
+  "section": "E10b_audit",
+  "source_run": "thesis_v8_1_cinc_t2882_r1",
+  "relation_to_prior_plan": {
+    "prior_plan_sha256": "5413c6aaaa27ecc83f2090f5d92806f883bdbb185ab983a5c80f34714a9db24e",
+    "prior_section": "E10b_defense",
+    "prior_run": "thesis_v8_1_cinc_t2882_r1_E10b_defense_v1",
+    "already_seen_before_this_plan": [
+      "E10b_defense: 오염률 0.5%(9건) 예산의 보수적 인증은 개발·평가의 모든 조건에서 C 인증 0회였다.",
+      "E10b_defense: 무작위 라벨 오류 0~1.0%에서 기존 인증의 인증 후 T 위험 초과는 0건이었다.",
+      "기존 E10b(T2882): 오류 은닉 1·2·5·10%에서 기존 인증의 인증 후 T 위험 초과가 관측되었다."
+    ],
+    "reason": "2차 심사 피드백 3번의 '보정 라벨 감사 표본(독립 재판독)' 방식을 별도로 검증하고, 위험통제가 실제로 깨졌던 오류 은닉 오염을 평가 조건에 포함한다.",
+    "prior_decisions_unchanged": "외부 H2, H3a의 사전등록과 판정, E10b_defense 결과는 그대로 둔다."
+  },
+  "fixed_inputs": "T2882 동결 A0의 C_scored.csv(1,646건)와 T_scored.csv(2,882건, 실제 AF 265건), M2·M3·M4 점수, 동결 후보 격자와 시작점. 전체 오판정 5%, 제공된 AF 미탐지 15%, 정책별 δ=0.10, 고정 순서 검정과 첫 실패 중단. 원래 C 인증과 T 집계를 재현하지 못하면 분석을 중단한다.",
+  "contamination": {
+    "evaluation_conditions": [
+      [
+        "clean",
+        0.0
+      ],
+      [
+        "error_hiding",
+        0.01
+      ],
+      [
+        "error_hiding",
+        0.02
+      ],
+      [
+        "error_hiding",
+        0.05
+      ],
+      [
+        "error_hiding",
+        0.1
+      ],
+      [
+        "random_flip",
+        0.01
+      ],
+      [
+        "random_flip",
+        0.02
+      ],
+      [
+        "random_flip",
+        0.05
+      ],
+      [
+        "random_flip",
+        0.1
+      ]
+    ],
+    "development_conditions": [
+      [
+        "clean",
+        0.0
+      ],
+      [
+        "error_hiding",
+        0.005
+      ],
+      [
+        "error_hiding",
+        0.015
+      ],
+      [
+        "random_flip",
+        0.005
+      ],
+      [
+        "random_flip",
+        0.015
+      ]
+    ],
+    "description": "기존 실험의 대조·오류 은닉·무작위 반전 조건을 사용하였다."
+  },
+  "audit_defense": {
+    "procedure": "처리 가능한 C 기록에서 감사 표본 m건을 비복원 균등 추출한다. 감사 표본은 오염 여부, 모델 판정, 참조 클래스, 위험점수와 무관하게 뽑는다. 독립 재판독 결과는 원래(오염 전) 참조와 같고, 재판독 불일치 시나리오에서는 각 기록이 확률 ρ로 반대 라벨이 된다. 표본에서 사용 중인 라벨과 재판독 라벨이 다른 건수 d를 센다.",
+    "decision_rule": "d > c이면 보정 라벨 오염 의심으로 판정하고 C 인증을 하지 않는다(전부 보류, 전수 재판독 필요로 기록). d ≤ c이면 감사한 기록의 라벨을 재판독 라벨로 바꾼 뒤 기존과 같은 고정 순서 검정으로 인증한다.",
+    "reader_disagreement_scenarios_rho": [
+      0.0,
+      0.005
+    ],
+    "rho_note": "ρ=0은 재판독이 원래 참조와 같은 기준이라는 가정이다. ρ=0.005는 E10b_defense 계획의 가정 오류율 상한(0.5%)을 재판독 불일치 시나리오로 사용한 값이며 측정값이 아니다.",
+    "m_grid": [
+      100,
+      150,
+      200,
+      300,
+      400,
+      600,
+      800
+    ],
+    "c_rule": "각 ρ와 m에서 깨끗한 C의 오탐지 확률 P(Binomial(m, ρ) > c) ≤ 0.05를 만족하는 가장 작은 정수 c. ρ=0이면 c=0.",
+    "m_rule": "개발 조건에서 오류 은닉 1.5%와 무작위 반전 1.5%의 오염 탐지율(d > c인 비율)이 모두 0.90 이상인 가장 작은 m. 격자 안에 없으면 m=800을 쓰고 기준 미달로 기록한다.",
+    "choice_status": "m 격자, 탐지율 0.90, 오탐지 0.05, 개발 오염률 0.5%·1.5%는 피드백이나 원 계획에 수치가 없어 연구자가 지정한 값이다."
+  },
+  "development": {
+    "data": "C만 사용한다. T의 위험이나 제공률은 보지 않는다.",
+    "seed": 20261214,
+    "repeats_per_condition": 200,
+    "outputs": "m·ρ별 오탐지율, 조건별 탐지율, 감사 통과 시 C 인증률"
+  },
+  "evaluation": {
+    "seed": 20261215,
+    "repeats_per_condition": 200,
+    "pairing": "한 반복에서 같은 오염 C와 같은 감사 표본(ρ별 같은 재판독 난수)을 기존 인증과 감사 인증에 함께 사용한다.",
+    "reference": "원래(깨끗한) T 참조에서 평가한다. 같은 T를 반복 사용하므로 반복을 독립 환자 검증으로 해석하지 않는다.",
+    "endpoints": [
+      "잘못된 인증: C 인증 후 T 전체 오판정률 5% 또는 제공된 AF 미탐지율 15% 초과",
+      "잘못된 인증 수와 비율(전체 반복 분모, 인증 반복 분모)",
+      "오염 의심 판정 수, C 인증 수, 두 관측 위험 충족 인증 수, 위험 정의 불가 수",
+      "평균 T 결과제공률(미인증·보류는 0 포함, 인증 반복만)",
+      "짝 비교: 감사로 막은 잘못된 인증 수, 감사 후 새로 생긴 잘못된 인증 수"
+    ],
+    "interpretation": "관측 초과율은 이론적 보장 위반 확률의 추정치가 아니다. 감사 비용 m건(재판독 건수)을 함께 보고한다."
+  },
+  "outputs": [
+    "baseline_reproduction.csv",
+    "E10b_audit_development.csv",
+    "E10b_audit_decision.json",
+    "E10b_audit_condition_log.csv",
+    "E10b_audit_summary.csv",
+    "SUMMARY.json"
+  ],
+  "thesis_location": "Ⅳ장 방법 절, Ⅴ장 평가 설계, Ⅵ.6 전후 비교, 표 39 Manage, 초록과 Ⅷ.2 기여",
+  "publication": {
+    "source_plan_sha256": "f3d41aae3ea0b5f9f0e743bf612919663e882dd5f6b4ef5fc29dbff62045f1b3",
+    "scope": "표본 감사 절차와 집계 조건을 보존한 공개본"
+  }
+}

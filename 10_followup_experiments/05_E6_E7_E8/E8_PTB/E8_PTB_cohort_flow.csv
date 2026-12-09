@@ -1,0 +1,4 @@
+analysis,baseline_n,variant_n,common_n,removed_n,added_n
+human_validated_T,4287,4287,4287,0,0
+AFL_positive_fixed_tau,4287,4301,4287,0,14
+AFL_positive_C,14729,14756,13882,847,874
